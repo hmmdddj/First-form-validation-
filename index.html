@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Sign Up</h1>
+            <p class="subtitle">Create your account to get started</p>
+            
+            <!-- Success banner (initially hidden) -->
+            <div id="success-banner" class="success-banner" role="alert" aria-live="polite" style="display: none;">
+                ✅ Form submitted successfully.
+            </div>
+            
+            <form id="signup-form" novalidate>
+                <!-- Name field -->
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        aria-invalid="false"
+                        aria-describedby="name-error"
+                        autocomplete="name"
+                        required
+                    >
+                    <div id="name-error" class="error-message" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <!-- Email field -->
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        aria-invalid="false"
+                        aria-describedby="email-error"
+                        autocomplete="email"
+                        required
+                    >
+                    <div id="email-error" class="error-message" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <!-- Password field -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        aria-invalid="false"
+                        aria-describedby="password-error password-strength"
+                        autocomplete="new-password"
+                        required
+                    >
+                    <div id="password-strength" class="password-strength" aria-live="polite"></div>
+                    <div id="password-error" class="error-message" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <!-- Submit button -->
+                <button type="submit" id="submit-btn" class="submit-btn" disabled>
+                    Submit
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    
+    <!-- Test data placeholders for manual testing -->
+    <!-- 
+    Valid test data:
+    - Name: John O'Connor-Smith
+    - Email: john@example.com
+    - Password: Abcdef1!
+    
+    Invalid test data:
+    - Name: J (too short)
+    - Email: invalid-email
+    - Password: weak123 (no uppercase/special)
+    -->
+</body>
+</html>
